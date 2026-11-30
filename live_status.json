@@ -1,4 +1,13 @@
 {
-  "checked_at": "2026-11-30T01:34:37.196231+00:00",
-  "live": []
+  "checked_at": "2026-11-30T02:52:45.119171+00:00",
+  "live": [
+    {
+      "platform": "kick",
+      "channel": "mokoutoaruotoko",
+      "title": "ハイパーゲーム大会を語る",
+      "url": "https://kick.com/mokoutoaruotoko",
+      "thumbnail": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720",
+      "viewers": null
+    }
+  ]
 }
