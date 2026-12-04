@@ -1,4 +1,13 @@
 {
-  "checked_at": "2026-12-04T06:59:56.945482+00:00",
-  "live": []
+  "checked_at": "2026-12-04T11:01:21.042238+00:00",
+  "live": [
+    {
+      "platform": "youtube",
+      "channel": "mokouliszt",
+      "title": "動画撮る",
+      "url": "https://www.youtube.com/watch?v=BzGkZwFhfGU",
+      "videoId": "BzGkZwFhfGU",
+      "thumbnail": "https://i.ytimg.com/vi/BzGkZwFhfGU/mqdefault.jpg"
+    }
+  ]
 }
