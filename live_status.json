@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T09:04:37.888844+00:00",
+  "checked_at": "2026-12-20T09:35:27.968029+00:00",
   "live": [
     {
       "platform": "kick",
@@ -7,7 +7,7 @@
       "title": "こんにちは",
       "url": "https://kick.com/mokoutoaruotoko",
       "thumbnail": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720",
-      "viewers": 1528
+      "viewers": 1534
     }
   ]
 }
