@@ -1,4 +1,13 @@
 {
-  "checked_at": "2026-12-26T14:31:37.287352+00:00",
-  "live": []
+  "checked_at": "2026-12-26T15:30:11.788059+00:00",
+  "live": [
+    {
+      "platform": "kick",
+      "channel": "mokoutoaruotoko",
+      "title": "疲れました",
+      "url": "https://kick.com/mokoutoaruotoko",
+      "thumbnail": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720",
+      "viewers": 3
+    }
+  ]
 }
