@@ -1,4 +1,13 @@
 {
-  "checked_at": "2026-12-26T08:32:31.333823+00:00",
-  "live": []
+  "checked_at": "2026-12-26T13:19:35.800657+00:00",
+  "live": [
+    {
+      "platform": "kick",
+      "channel": "mokoutoaruotoko",
+      "title": "失望",
+      "url": "https://kick.com/mokoutoaruotoko",
+      "thumbnail": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720",
+      "viewers": 94
+    }
+  ]
 }
