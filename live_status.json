@@ -1,4 +1,13 @@
 {
-  "checked_at": "2026-12-29T07:15:39.425808+00:00",
-  "live": []
+  "checked_at": "2026-12-29T12:53:11.149286+00:00",
+  "live": [
+    {
+      "platform": "kick",
+      "channel": "mokoutoaruotoko",
+      "title": "逆鱗",
+      "url": "https://kick.com/mokoutoaruotoko",
+      "thumbnail": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720",
+      "viewers": null
+    }
+  ]
 }
