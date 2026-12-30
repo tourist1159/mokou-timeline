@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T14:57:13.208550+00:00",
+  "checked_at": "2026-12-30T15:28:03.713755+00:00",
   "live": [
     {
       "platform": "kick",
@@ -7,7 +7,7 @@
       "title": "僕はおかしくなってしまったのでしょうか？",
       "url": "https://kick.com/mokoutoaruotoko",
       "thumbnail": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720",
-      "viewers": null
+      "viewers": 1973
     }
   ]
 }
