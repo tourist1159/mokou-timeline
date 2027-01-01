@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T12:55:48.523180+00:00",
+  "checked_at": "2027-01-01T13:26:38.265211+00:00",
   "live": [
     {
       "platform": "kick",
@@ -7,7 +7,7 @@
       "title": "漢の放送",
       "url": "https://kick.com/mokoutoaruotoko",
       "thumbnail": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720",
-      "viewers": 1728
+      "viewers": 1830
     }
   ]
 }
