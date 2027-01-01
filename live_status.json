@@ -1,13 +1,4 @@
 {
-  "checked_at": "2027-01-01T05:24:20.686089+00:00",
-  "live": [
-    {
-      "platform": "kick",
-      "channel": "mokoutoaruotoko",
-      "title": "新年放送",
-      "url": "https://kick.com/mokoutoaruotoko",
-      "thumbnail": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720",
-      "viewers": 2154
-    }
-  ]
+  "checked_at": "2027-01-01T05:29:30.319723+00:00",
+  "live": []
 }
